@@ -1,0 +1,74 @@
+[{
+  "_id": {
+    "$oid": "699fec704ea7e4b84cfff7f5"
+  },
+  "name": "Deepthi",
+  "email": "deepthic1406@gmail.com",
+  "password": "$2b$10$rd8/rm381HaDZm/SAIUGkO3mGoP3bRcRqHOfROblx5OPhpK6m1rkm",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2026-02-26T06:47:12.152Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-30T10:07:56.716Z"
+  },
+  "customId": "U260226934",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69da16c61e0eb6f3c7c777b3"
+  },
+  "name": "pricilla",
+  "email": "deepthi2024@gmail.com",
+  "password": "$2b$10$Npbs3Cdn4UJ9fiCVVgkx8eVTRH0MH7etQ.PiJzT3G0CQSb6oE.emS",
+  "phone": "8097678908",
+  "role": "user",
+  "customId": "U260411001",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-04-11T09:39:18.959Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-11T09:39:18.959Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69db2c5b76c24ccd7eb8d982"
+  },
+  "name": "kavi",
+  "email": "kavi123@gmail.com",
+  "password": "$2b$10$7Ti7frLeQO328IaSzvHheOPbetsvBQxJangM8OZLf5xRR2yDWQMmS",
+  "phone": "",
+  "role": "user",
+  "customId": "U260412001",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-04-12T05:23:39.349Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T05:23:39.349Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69db3c822b2b1544089ff458"
+  },
+  "name": "kevin",
+  "email": "kevi123@gmail.com",
+  "password": "$2b$10$XNdtz2Z46rCtfFmRZCS.8OOlpxN2/xwKqPdUnskoxUPaiuXXqNCtW",
+  "phone": "",
+  "role": "user",
+  "customId": "U260412002",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-04-12T06:32:34.340Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-12T06:32:34.340Z"
+  },
+  "__v": 0
+}]

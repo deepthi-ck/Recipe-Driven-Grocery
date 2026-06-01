@@ -1,0 +1,64 @@
+[{
+  "_id": {
+    "$oid": "69c807ade97ac50796919ee6"
+  },
+  "title": "Chicken Biryani",
+  "image": "/uploads/recipes/recipe-1774716844965-29004921.png",
+  "cookTime": "45 minutes",
+  "recipeId": "REC1774716845098885",
+  "createdAt": {
+    "$date": "2026-03-28T16:54:05.147Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-28T16:54:05.147Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c807bce97ac50796919ee8"
+  },
+  "title": "Paneer Butter Masala",
+  "image": "/uploads/recipes/recipe-1774716860847-613084730.png",
+  "cookTime": "\t30 minutes",
+  "recipeId": "REC1774716860889102",
+  "createdAt": {
+    "$date": "2026-03-28T16:54:20.890Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-28T16:54:20.890Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c807c2e97ac50796919eea"
+  },
+  "title": "Butter Chicken",
+  "image": "/uploads/recipes/recipe-1774716866109-496857044.png",
+  "cookTime": "50 minutes",
+  "recipeId": "REC1774716866117257",
+  "createdAt": {
+    "$date": "2026-03-28T16:54:26.118Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-28T16:54:26.118Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce26ac15a948db6131e793"
+  },
+  "title": "Garlic Naan",
+  "image": "/uploads/recipes/recipe-1775117995737-223587559.png",
+  "cookTime": "20 minutes",
+  "recipeId": "REC1775117996467735",
+  "createdAt": {
+    "$date": "2026-04-02T08:19:56.510Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T08:19:56.510Z"
+  },
+  "__v": 0
+}]

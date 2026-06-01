@@ -1,0 +1,540 @@
+[{
+  "_id": {
+    "$oid": "69c807cde97ac50796919eec"
+  },
+  "recipeId": "REC1774716845098885",
+  "title": "Chicken Biryani",
+  "description": "Aromatic and flavorful Indian rice dish with tender chicken pieces cooked with fragrant basmati rice and exotic spices",
+  "servings": 4,
+  "image": "/uploads/recipes/recipe-1774716877748-22486476.png",
+  "videoUrl": "https://youtu.be/guqBnhIIKt4?si=G0ZpJ-QRc9TyQ_r-",
+  "ingredients": [
+    {
+      "name": "Chicken",
+      "quantity": "500g",
+      "_id": {
+        "$oid": "69c807cde97ac50796919eed"
+      }
+    },
+    {
+      "name": "Basmati Rice",
+      "quantity": "2 cups",
+      "_id": {
+        "$oid": "69c807cde97ac50796919eee"
+      }
+    },
+    {
+      "name": "Onions",
+      "quantity": "2 large",
+      "_id": {
+        "$oid": "69c807cde97ac50796919eef"
+      }
+    },
+    {
+      "name": "Ginger Garlic Paste",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef0"
+      }
+    },
+    {
+      "name": "Biryani Masala",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef1"
+      }
+    },
+    {
+      "name": "Oil",
+      "quantity": "4 tbsp",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef2"
+      }
+    },
+    {
+      "name": "Salt",
+      "quantity": "to taste",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef3"
+      }
+    },
+    {
+      "name": "Yogurt",
+      "quantity": "1/2 cup",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef4"
+      }
+    },
+    {
+      "name": "Mint Leaves",
+      "quantity": "1/2 cup",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef5"
+      }
+    },
+    {
+      "name": "Coriander Leaves",
+      "quantity": "1/2 cup",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef6"
+      }
+    },
+    {
+      "name": "Green Chilies",
+      "quantity": "3-4",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef7"
+      }
+    },
+    {
+      "name": "Whole Spices",
+      "quantity": "1 tbsp",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef8"
+      }
+    },
+    {
+      "name": "Saffron",
+      "quantity": "few strands",
+      "_id": {
+        "$oid": "69c807cde97ac50796919ef9"
+      }
+    },
+    {
+      "name": "Warm Milk",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69c807cde97ac50796919efa"
+      }
+    },
+    {
+      "name": "Ghee",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69c807cde97ac50796919efb"
+      }
+    },
+    {
+      "name": "Fried Onions",
+      "quantity": "1/2 cup",
+      "_id": {
+        "$oid": "69c807cde97ac50796919efc"
+      }
+    }
+  ],
+  "instructions": [
+    "Wash and soak basmati rice for 30 minutes",
+    "Marinate chicken with ginger garlic paste, biryani masala, yogurt, and salt for 30 minutes",
+    "Heat oil and ghee in a heavy-bottomed pot",
+    "Add whole spices and fry until aromatic",
+    "Add sliced onions and fry until golden brown",
+    "Add marinated chicken and cook for 10 minutes",
+    "In another pot, boil water with whole spices, add soaked rice",
+    "Cook rice until 70% done",
+    "Drain the rice",
+    "In the chicken pot, layer half the rice over the chicken",
+    "Sprinkle fried onions, mint leaves, coriander leaves, and green chilies",
+    "Add remaining rice on top",
+    "Drizzle saffron milk and ghee",
+    "Cover tightly with lid and seal",
+    "Cook on low flame for 20-25 minutes",
+    "Let it rest for 10 minutes",
+    "Gently mix the layers",
+    "Serve hot with raita and salad"
+  ],
+  "createdAt": {
+    "$date": "2026-03-28T16:54:37.832Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-28T16:54:37.832Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c8084fe97ac50796919efe"
+  },
+  "recipeId": "REC1774716860889102",
+  "title": "Paneer Butter Masala",
+  "description": "Rich and creamy cottage cheese curry in a buttery tomato gravy with aromatic spices",
+  "servings": 4,
+  "image": "/uploads/recipes/recipe-1774717007245-654606687.png",
+  "videoUrl": "https://youtu.be/U1LVDFwi8qI?si=OgD78i8lEg-slvv8",
+  "ingredients": [
+    {
+      "name": "Paneer",
+      "quantity": "250g",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919eff"
+      }
+    },
+    {
+      "name": "Tomatoes",
+      "quantity": "4 large",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f00"
+      }
+    },
+    {
+      "name": "Butter",
+      "quantity": "3 tbsp",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f01"
+      }
+    },
+    {
+      "name": "Fresh Cream",
+      "quantity": "1/2 cup",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f02"
+      }
+    },
+    {
+      "name": "Cashews",
+      "quantity": "10-12",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f03"
+      }
+    },
+    {
+      "name": "Ginger Garlic Paste",
+      "quantity": "1 tbsp",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f04"
+      }
+    },
+    {
+      "name": "Red Chili Powder",
+      "quantity": "1 tsp",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f05"
+      }
+    },
+    {
+      "name": "Garam Masala",
+      "quantity": "1 tsp",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f06"
+      }
+    },
+    {
+      "name": "Kasuri Methi",
+      "quantity": "1 tbsp",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f07"
+      }
+    },
+    {
+      "name": "Sugar",
+      "quantity": "1 tsp",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f08"
+      }
+    },
+    {
+      "name": "Salt",
+      "quantity": "to taste",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f09"
+      }
+    },
+    {
+      "name": "Oil",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f0a"
+      }
+    },
+    {
+      "name": "Onion",
+      "quantity": "1 large",
+      "_id": {
+        "$oid": "69c8084fe97ac50796919f0b"
+      }
+    }
+  ],
+  "instructions": [
+    "Blanch tomatoes and make smooth puree",
+    "Soak cashews in warm water and make paste",
+    "Heat butter and oil in a pan",
+    "Add ginger garlic paste and saute",
+    "Add tomato puree and cook for 10 minutes",
+    "Add cashew paste, red chili powder, sugar, salt",
+    "Cook until oil separates from the gravy",
+    "Add garam masala and mix well",
+    "Add paneer cubes and fresh cream",
+    "Simmer for 5 minutes",
+    "Sprinkle kasuri methi",
+    "Garnish with more cream and butter",
+    "Serve hot with naan or roti"
+  ],
+  "createdAt": {
+    "$date": "2026-03-28T16:56:47.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-28T16:56:47.350Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c8086de97ac50796919f0d"
+  },
+  "recipeId": "REC1774716866117257",
+  "title": "Butter Chicken",
+  "description": "Creamy and rich chicken curry in a tomato butter gravy with aromatic spices",
+  "servings": 4,
+  "image": "/uploads/recipes/recipe-1774717036996-777433443.png",
+  "videoUrl": "https://youtu.be/D_fYk8mBaF4?si=tgZX_dD-bDaT_GRC",
+  "ingredients": [
+    {
+      "name": "Chicken",
+      "quantity": "500g",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f0e"
+      }
+    },
+    {
+      "name": "Butter",
+      "quantity": "4 tbsp",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f0f"
+      }
+    },
+    {
+      "name": "Tomatoes",
+      "quantity": "4 large",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f10"
+      }
+    },
+    {
+      "name": "Fresh Cream",
+      "quantity": "1/2 cup",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f11"
+      }
+    },
+    {
+      "name": "Cashews",
+      "quantity": "10-12",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f12"
+      }
+    },
+    {
+      "name": "Ginger Garlic Paste",
+      "quantity": "1 tbsp",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f13"
+      }
+    },
+    {
+      "name": "Red Chili Powder",
+      "quantity": "1 tsp",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f14"
+      }
+    },
+    {
+      "name": "Garam Masala",
+      "quantity": "1 tsp",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f15"
+      }
+    },
+    {
+      "name": "Kasuri Methi",
+      "quantity": "1 tbsp",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f16"
+      }
+    },
+    {
+      "name": "Honey",
+      "quantity": "1 tbsp",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f17"
+      }
+    },
+    {
+      "name": "Salt",
+      "quantity": "to taste",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f18"
+      }
+    },
+    {
+      "name": "Oil",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f19"
+      }
+    },
+    {
+      "name": "Onion",
+      "quantity": "1",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f1a"
+      }
+    },
+    {
+      "name": "Lemon Juice",
+      "quantity": "1 tbsp",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f1b"
+      }
+    },
+    {
+      "name": "Yogurt",
+      "quantity": "1/4 cup",
+      "_id": {
+        "$oid": "69c8086de97ac50796919f1c"
+      }
+    }
+  ],
+  "instructions": [
+    "Marinate chicken with yogurt, ginger garlic, red chili powder, salt, and lemon juice for 2 hours",
+    "Grill or pan fry chicken until charred, set aside",
+    "Blanch tomatoes and make puree",
+    "Soak cashews and make paste",
+    "Heat butter and oil, add chopped onion",
+    "Saute until golden, add ginger garlic",
+    "Add tomato puree and cook for 10 minutes",
+    "Add cashew paste, red chili powder, salt",
+    "Cook until gravy thickens and oil separates",
+    "Add honey and garam masala",
+    "Add grilled chicken and cook for 5 minutes",
+    "Add fresh cream and kasuri methi",
+    "Simmer for 2-3 minutes",
+    "Garnish with more butter and cream",
+    "Serve hot with naan or rice"
+  ],
+  "createdAt": {
+    "$date": "2026-03-28T16:57:17.062Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-28T16:57:17.062Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce284815a948db6131e795"
+  },
+  "recipeId": "REC1775117996467735",
+  "title": "Garlic Naan",
+  "description": "Soft, fluffy, and buttery Indian flatbread made with all-purpose flour, yogurt, and topped with fresh garlic and coriander",
+  "servings": 4,
+  "image": "/uploads/recipes/recipe-1775118407150-500801923.png",
+  "videoUrl": "https://youtu.be/nRMn33hGMMc?si=vAIliTt-6thz_VVL",
+  "ingredients": [
+    {
+      "name": "All-Purpose Flour (Maida)",
+      "quantity": "2 cups",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbcecfe"
+      }
+    },
+    {
+      "name": "Yogurt",
+      "quantity": "1/4 cup",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbcecff"
+      }
+    },
+    {
+      "name": "Warm Milk",
+      "quantity": "1/2 cup",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced00"
+      }
+    },
+    {
+      "name": "Baking Powder",
+      "quantity": "1 tsp",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced01"
+      }
+    },
+    {
+      "name": "Baking Soda",
+      "quantity": "1/4 tsp",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced02"
+      }
+    },
+    {
+      "name": "Sugar",
+      "quantity": "1 tsp",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced03"
+      }
+    },
+    {
+      "name": "Salt",
+      "quantity": "to taste",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced04"
+      }
+    },
+    {
+      "name": "Oil",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced05"
+      }
+    },
+    {
+      "name": "Garlic",
+      "quantity": "4-5 cloves",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced06"
+      }
+    },
+    {
+      "name": "Fresh Coriander",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced07"
+      }
+    },
+    {
+      "name": "Butter",
+      "quantity": "2 tbsp",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced08"
+      }
+    },
+    {
+      "name": "Nigella Seeds",
+      "quantity": "1/2 tsp",
+      "_id": {
+        "$oid": "69ce3bdeaee1e08a3fbced09"
+      }
+    }
+  ],
+  "instructions": [
+    "In a large bowl, mix flour, baking powder, baking soda, sugar, and salt",
+    "Add yogurt, warm milk, and oil. Mix until dough comes together",
+    "Knead for 8-10 minutes until smooth and soft",
+    "Cover and let rest for 2-3 hours in a warm place",
+    "Divide dough into 4 equal portions",
+    "Roll each portion into an oval or teardrop shape",
+    "Sprinkle minced garlic and coriander on top",
+    "Press gently to stick the toppings",
+    "Heat a tawa or skillet on medium-high heat",
+    "Place naan on hot tawa, cook until bubbles appear",
+    "Flip and cook the other side until golden brown",
+    "Apply butter on top",
+    "Optional: Cook directly on flame for a charred effect",
+    "Serve hot with curry or dal"
+  ],
+  "createdAt": {
+    "$date": "2026-04-02T08:26:48.195Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T09:50:22.754Z"
+  },
+  "__v": 0
+}]

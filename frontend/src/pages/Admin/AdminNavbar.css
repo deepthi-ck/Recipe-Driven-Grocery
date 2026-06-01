@@ -1,0 +1,127 @@
+.admin-navbar {
+  background: #cce0cc;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  width: 100%;
+}
+
+.admin-navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Section */
+.admin-navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  color: #1a2a1a;
+  width: 28px;
+  height: 28px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a2a1a;
+  letter-spacing: -0.3px;
+  font-family: 'Playfair Display', serif;
+}
+
+.admin-badge {
+  background: #183f30;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-left: 8px;
+}
+
+/* Right Side Actions */
+.admin-navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.view-site-btn, .logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.view-site-btn {
+  background: rgba(26, 42, 26, 0.08);
+  color: #1a2a1a;
+}
+
+.view-site-btn:hover {
+  background: rgba(26, 42, 26, 0.15);
+  transform: translateY(-1px);
+}
+
+.logout-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.logout-btn:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-navbar-container {
+    padding: 0 20px;
+  }
+  
+  .logo-text {
+    font-size: 18px;
+  }
+  
+  .admin-badge {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+  
+  .view-site-btn span,
+  .logout-btn span {
+    display: none;
+  }
+  
+  .view-site-btn, .logout-btn {
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-navbar-container {
+    padding: 0 16px;
+  }
+  
+  .logo-icon {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .logo-text {
+    font-size: 16px;
+  }
+}

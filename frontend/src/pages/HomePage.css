@@ -1,0 +1,448 @@
+/* Add smooth scrolling to the entire page */
+html {
+  scroll-behavior: smooth;
+}
+
+.homepage {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 32px;
+}
+
+/* Hero Section with Scrolling Images */
+.hero-section {
+  position: relative;
+  height: 500px;
+  margin-bottom: 56px;
+  overflow: hidden;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.hero-slideshow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hero-slide.active {
+  opacity: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(84, 128, 84, 0.7);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.02em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero-content p {
+  font-size: 18px;
+  color: #FFFFFF;
+  max-width: 600px;
+  margin: 0 auto;
+  font-weight: 400;
+  line-height: 1.6;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation Dots */
+.hero-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 3;
+}
+
+.hero-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.hero-dot:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: scale(1.2);
+}
+
+.hero-dot.active {
+  width: 24px;
+  border-radius: 5px;
+  background: #FFFFFF;
+}
+
+/* Search Section */
+.search-section {
+  margin-bottom: 56px;
+}
+
+.search-container {
+  position: relative;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.search-icon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #548054;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.search-input {
+  width: 100%;
+  padding: 16px 52px 16px 56px;
+  font-size: 15px;
+  border: 1.5px solid #E8E8E8;
+  border-radius: 8px;
+  background: white;
+  transition: all 0.3s ease;
+  outline: none;
+  font-family: 'Inter', sans-serif;
+  color: #206020;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.search-input:focus {
+  border-color: #548054;
+  box-shadow: 0 0 0 3px rgba(84, 128, 84, 0.1);
+}
+
+.search-input::placeholder {
+  color: #C0C0C0;
+  font-weight: 400;
+}
+
+.search-clear {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #C0C0C0;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+  border-radius: 0;
+}
+
+.search-clear:hover {
+  color: #548054;
+}
+
+.search-loader {
+  text-align: center;
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #548054;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.search-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #E8E8E8;
+  border-top-color: #548054;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Recipes Section - White background with sharp corners */
+.recipes-section {
+  margin-top: 24px;
+  background: #FFFFFF;
+  border-radius: 0;
+  padding: 48px 40px;
+  border: 1px solid #F0F0F0;
+  scroll-margin-top: 90px;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Highlight animation when scrolling to recipes */
+.recipes-section.highlight {
+  animation: highlightPulse 1s ease-out;
+  border-color: #548054;
+}
+
+@keyframes highlightPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(84, 128, 84, 0.4);
+    border-color: #548054;
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(84, 128, 84, 0.1);
+    border-color: #548054;
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(84, 128, 84, 0);
+    border-color: #F0F0F0;
+  }
+}
+
+.recipes-header {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.recipes-header h2 {
+  font-size: 36px;
+  color: #206020;
+  margin-bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-weight: 600;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.01em;
+}
+
+.result-count {
+  font-size: 14px;
+  font-weight: 500;
+  color: #548054;
+  background: rgba(84, 128, 84, 0.1);
+  padding: 5px 14px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+}
+
+.no-results {
+  color: #548054;
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.no-recipes {
+  text-align: center;
+  padding: 80px 24px;
+  background: #FAFAFA;
+  border-radius: 0;
+  color: #406040;
+  border: 1px solid #F0F0F0;
+}
+
+.clear-search-btn {
+  margin-top: 24px;
+  padding: 12px 32px;
+  background: transparent;
+  color: #548054;
+  border: 1.5px solid #548054;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+  text-transform: lowercase;
+  letter-spacing: 0.3px;
+}
+
+.clear-search-btn:hover {
+  background: #548054;
+  color: white;
+  border-color: #548054;
+  transform: translateY(-2px);
+}
+
+/* Recipe Grid */
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 36px;
+}
+
+/* Loading & Error States */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  background: #FFFFFF;
+  border-radius: 0;
+  margin: 40px 24px;
+  padding: 80px;
+  border: 1px solid #F0F0F0;
+}
+
+.loading-container p {
+  color: #406040;
+  font-size: 16px;
+  margin-top: 24px;
+}
+
+.spinner {
+  width: 44px;
+  height: 44px;
+  border: 2px solid #E8E8E8;
+  border-top-color: #548054;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+.error-container {
+  text-align: center;
+  padding: 80px 24px;
+  background: #FFFFFF;
+  border-radius: 0;
+  margin: 40px 24px;
+  border: 1px solid #F0F0F0;
+}
+
+.error-message {
+  color: #548054;
+  font-size: 16px;
+  margin-bottom: 28px;
+  font-weight: 500;
+}
+
+.retry-btn {
+  padding: 12px 36px;
+  background: #548054;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.retry-btn:hover {
+  background: #406940;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .homepage {
+    padding: 24px 20px;
+  }
+
+  .hero-section {
+    height: 400px;
+    margin-bottom: 40px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+    padding: 0 20px;
+  }
+
+  .hero-dots {
+    bottom: 15px;
+    gap: 8px;
+  }
+
+  .hero-dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .hero-dot.active {
+    width: 20px;
+  }
+
+  .search-input {
+    padding: 14px 44px 14px 52px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+  .recipes-section {
+    padding: 32px 24px;
+    border-radius: 0;
+    scroll-margin-top: 70px;
+  }
+
+  .recipes-header h2 {
+    font-size: 28px;
+  }
+
+  .result-count {
+    font-size: 11px;
+  }
+
+  .recipes-grid {
+    gap: 24px;
+    grid-template-columns: 1fr;
+  }
+
+  .loading-container {
+    margin: 20px;
+    padding: 48px;
+  }
+}

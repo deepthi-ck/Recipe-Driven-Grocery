@@ -1,0 +1,275 @@
+[{
+  "_id": {
+    "$oid": "69a5a918d991cea0cffc2e2d"
+  },
+  "id": "0203262043P001",
+  "name": "TVS Xpod Matte Black",
+  "images": [
+    "/uploads/products/1772464408252-TVS-Xpod-Matte-Black1.png",
+    "/uploads/products/1772464408253-TVS-Xpod-Matte-Black2.png"
+  ],
+  "stock": 10,
+  "price": 3500,
+  "discount": 5,
+  "description": "Premium matte black full face helmet",
+  "warranty": "1 Year Manufacturer Warranty",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-02T15:13:28.353Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-09T08:01:25.878Z"
+  },
+  "__v": 4,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "modelId": "02032611M001",
+  "brandId": "26022612B001",
+  "productType": "Helmet",
+  "brandName": "TVS"
+},
+{
+  "_id": {
+    "$oid": "69a6f5d5ca70f9fec3bfd8a7"
+  },
+  "id": "0303262023P001",
+  "name": "ROYAL ENFIELD SUN PEAK",
+  "images": [
+    "/uploads/products/1772549589515-RE_OFhelmet1.png",
+    "/uploads/products/1772549589532-RE_OFhelmet2.png",
+    "/uploads/products/1772549589552-RE_OFhelmet3.png"
+  ],
+  "stock": 15,
+  "price": 4500,
+  "discount": 10,
+  "description": "Premium Royal Enfield Open face helmet",
+  "warranty": "2 Years Manufacturer Warranty",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-03T14:53:09.729Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-09T08:02:35.695Z"
+  },
+  "__v": 1,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "modelId": "03032613M001",
+  "brandId": "03032610B003",
+  "productType": "Helmet",
+  "brandName": "Royal Enfield"
+},
+{
+  "_id": {
+    "$oid": "69ad7f871aea14fcc63e8890"
+  },
+  "id": "0803261924P001",
+  "name": "Vega Clear Visor",
+  "images": [
+    "/uploads/products/1772978055546-633281356.png",
+    "/uploads/products/1772978055584-398859.png"
+  ],
+  "stock": 30,
+  "price": 399,
+  "discount": 5,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "description": "Original Vega Clear Helmet Visor",
+  "warranty": "6 Months Manufacturer Warranty",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-08T13:54:15.822Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-08T13:54:15.822Z"
+  },
+  "__v": 0,
+  "modelId": "05032613M001",
+  "productType": "Helmet Accessories",
+  "brandId": "04032612B001",
+  "brandName": "Vega"
+},
+{
+  "_id": {
+    "$oid": "69ae4ed1823c13b0396a79ef"
+  },
+  "id": "0903261008P001",
+  "name": "TVS MissFit Helmet for Women",
+  "images": [
+    "/uploads/products/1773031120919-33578584.png",
+    "/uploads/products/1773031120922-527586281.png",
+    "/uploads/products/1773031120923-411401975.png"
+  ],
+  "stock": 40,
+  "price": 2499,
+  "discount": 10,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "description": "Stylish and lightweight helmet designed for women riders with superior safety and comfort.",
+  "warranty": "1 Year Manufacturer Warranty",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-09T04:38:41.078Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-09T08:03:08.079Z"
+  },
+  "__v": 1,
+  "modelId": "09032609M001",
+  "brandId": "26022612B001",
+  "productType": "Helmet",
+  "brandName": "TVS"
+},
+{
+  "_id": {
+    "$oid": "69ae5a53823c13b0396a7ac9"
+  },
+  "id": "0903261057P001",
+  "name": "Vega Crux Modular Helmet for common use for Men and Women",
+  "images": [
+    "/uploads/products/1773034067481-170188638.png",
+    "/uploads/products/1773034067492-332940605.png",
+    "/uploads/products/1773034067493-912827562.png"
+  ],
+  "stock": 30,
+  "price": 1999,
+  "discount": 5,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "description": "Lightweight and durable helmet for daily riders",
+  "warranty": "1 Year Manufacturer Warranty",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-09T05:27:47.561Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-09T08:03:39.338Z"
+  },
+  "__v": 2,
+  "modelId": "09032610M001",
+  "brandId": "03032610B005",
+  "productType": "Helmet",
+  "brandName": "Vega"
+},
+{
+  "_id": {
+    "$oid": "69ae7e01ce41b4e376f28e41"
+  },
+  "id": "0903261330P001",
+  "name": "Steelbird Lock",
+  "images": [
+    "/uploads/products/1773043200906-680443249.png",
+    "/uploads/products/1773043200910-992104724.png"
+  ],
+  "stock": 40,
+  "price": 299,
+  "discount": 5,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "description": "Helmet Lock Anti-Theft Multipurpose Steel Cable Safety Lock with 2 Keys for Bike",
+  "warranty": "6 Months Manufacturer Warranty",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-09T08:00:01.105Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-09T08:00:01.105Z"
+  },
+  "__v": 0,
+  "modelId": "05032615M003",
+  "productType": "Helmet Accessories",
+  "brandId": "04032613B004",
+  "brandName": "Steelbird"
+},
+{
+  "_id": {
+    "$oid": "69c009beda838086656b61ad"
+  },
+  "id": "2203262054P001",
+  "modelId": "22032614M001",
+  "brandId": "04032613B004",
+  "brandName": "Steelbird",
+  "productType": "Helmet",
+  "name": "STEELBIRD SBA ROAD (matt black grey)",
+  "images": [
+    "/uploads/products/1774193084552-steelba-7-h1.png",
+    "/uploads/products/1774193084692-steelba-7-h2.png",
+    "/uploads/products/1774193084729-steelba-7-h3.png"
+  ],
+  "stock": 50,
+  "price": 1499,
+  "discount": 10,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "description": "Premium Steelbird helmet",
+  "warranty": "1year Manufacturer Warranty",
+  "recommendedAccessories": [],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-03-22T15:24:46.741Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-22T15:24:46.741Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69df3822ae7009697720da86"
+  },
+  "id": "1504261232P001",
+  "modelId": "05032615M001",
+  "brandId": "04032613B002",
+  "brandName": "Studds",
+  "productType": "Helmet Accessories",
+  "name": "Studds Clear Helmet Visor",
+  "images": [
+    "/uploads/products/1776236578847-studdsvisior-ha1.png"
+  ],
+  "stock": 100,
+  "price": 399,
+  "discount": 5,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "description": "Original Studds Smoked Helmet Visor. Reduces glare and provides protection from bright sunlight. Compatible with most Studds helmets. Perfect for day riding.",
+  "warranty": "4 Months Manufacturer Warranty",
+  "recommendedAccessories": [],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-04-15T07:02:58.972Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-15T07:02:58.972Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69df477596433400d4ea9815"
+  },
+  "id": "1504261338P001",
+  "modelId": "05032615M002",
+  "brandId": "04032612B001",
+  "brandName": "Vega",
+  "productType": "Helmet Accessories",
+  "name": "Vega Helmet Spoiler",
+  "images": [
+    "/uploads/products/1776240501304-vegaspoiler-ha.png"
+  ],
+  "stock": 500,
+  "price": 299,
+  "discount": 5,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "description": "Aerodynamic spoiler for Vega helmets. Enhances style and stability while riding. Easy to install and remove.",
+  "warranty": "2 Months Warranty",
+  "recommendedAccessories": [],
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-04-15T08:08:21.457Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-15T08:08:21.457Z"
+  },
+  "__v": 0
+}]

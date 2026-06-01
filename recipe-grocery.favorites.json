@@ -1,0 +1,17 @@
+[{
+  "_id": {
+    "$oid": "69cdfcd603776015ff33c2d4"
+  },
+  "sessionId": "guest",
+  "recipeId": "REC1774716860889102",
+  "recipeTitle": "Paneer Butter Masala",
+  "recipeImage": "/uploads/recipes/recipe-1774717007245-654606687.png",
+  "cookTime": "",
+  "createdAt": {
+    "$date": "2026-04-02T05:21:27.004Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T05:21:27.004Z"
+  },
+  "__v": 0
+}]

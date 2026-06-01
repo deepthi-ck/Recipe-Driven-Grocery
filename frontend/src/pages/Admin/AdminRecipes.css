@@ -1,0 +1,438 @@
+.admin-recipes {
+  padding: 24px;
+  background: #FFFFFF;
+  min-height: 100vh;
+}
+
+.admin-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.admin-section-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #206020;
+  font-family: 'Playfair Display', serif;
+}
+
+.add-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #548054;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.add-btn:hover {
+  background: #406940;
+  transform: translateY(-2px);
+}
+
+/* Table Styles */
+.recipes-table-container {
+  overflow-x: auto;
+  border: 1px solid #F0F0F0;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th {
+  text-align: left;
+  padding: 16px;
+  background: #FAFAFA;
+  font-size: 13px;
+  font-weight: 600;
+  color: #206020;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.admin-table td {
+  padding: 16px;
+  font-size: 13px;
+  color: #406040;
+  border-bottom: 1px solid #F0F0F0;
+  vertical-align: middle;
+}
+
+.admin-table tr:hover {
+  background: #FAFAFA;
+}
+
+.recipe-id {
+  font-weight: 500;
+  color: #548054;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.table-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border: 1px solid #F0F0F0;
+}
+
+.image-placeholder {
+  width: 50px;
+  height: 50px;
+  background: #FAFAFA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #C0C0C0;
+  border: 1px solid #F0F0F0;
+}
+
+.recipe-title {
+  font-weight: 500;
+  color: #206020;
+}
+
+.cook-time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #548054;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn, .delete-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.edit-btn {
+  background: transparent;
+  color: #548054;
+  border: 1px solid #548054;
+}
+
+.edit-btn:hover {
+  background: #548054;
+  color: white;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #dc3545;
+  border: 1px solid #dc3545;
+}
+
+.delete-btn:hover {
+  background: #dc3545;
+  color: white;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #FFFFFF;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1px solid #F0F0F0;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.modal-header h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #206020;
+  font-family: 'Playfair Display', serif;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #C0C0C0;
+  transition: color 0.2s ease;
+  padding: 4px;
+}
+
+.close-btn:hover {
+  color: #548054;
+}
+
+/* Form Styles */
+.recipe-form {
+  padding: 24px;
+}
+
+.form-error {
+  background: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  border-left: 3px solid #c62828;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #206020;
+}
+
+.required {
+  color: #dc3545;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #F0F0F0;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+  color: #206020;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #548054;
+  box-shadow: 0 0 0 2px rgba(84, 128, 84, 0.1);
+}
+
+/* Image Upload */
+.image-upload-area {
+  position: relative;
+  border: 2px dashed #F0F0F0;
+  background: #FAFAFA;
+  transition: all 0.2s ease;
+  overflow: hidden;
+}
+
+.image-upload-area:hover {
+  border-color: #548054;
+}
+
+.upload-placeholder {
+  padding: 40px;
+  text-align: center;
+  color: #C0C0C0;
+}
+
+.upload-placeholder svg {
+  margin-bottom: 12px;
+  color: #C0C0C0;
+}
+
+.upload-placeholder p {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #406040;
+}
+
+.upload-placeholder span {
+  font-size: 12px;
+  color: #C0C0C0;
+}
+
+.image-preview {
+  position: relative;
+  width: 100%;
+  height: 200px;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.remove-image-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.remove-image-btn:hover {
+  background: rgba(220, 53, 69, 0.8);
+}
+
+.file-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #F0F0F0;
+}
+
+.cancel-btn, .submit-btn {
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+  border: none;
+}
+
+.cancel-btn {
+  background: transparent;
+  color: #406040;
+  border: 1px solid #F0F0F0;
+}
+
+.cancel-btn:hover {
+  border-color: #548054;
+  color: #548054;
+}
+
+.submit-btn {
+  background: #548054;
+  color: white;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #406940;
+  transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Loading & Error States */
+.admin-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  font-size: 14px;
+  color: #406040;
+}
+
+.admin-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  font-size: 14px;
+  color: #dc3545;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-recipes {
+    padding: 16px;
+  }
+  
+  .admin-section-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  
+  .add-btn {
+    justify-content: center;
+  }
+  
+  .admin-table th,
+  .admin-table td {
+    padding: 12px;
+  }
+  
+  .actions {
+    flex-direction: column;
+  }
+  
+  .edit-btn, .delete-btn {
+    justify-content: center;
+  }
+  
+  .modal-content {
+    width: 95%;
+    margin: 16px;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .cancel-btn, .submit-btn {
+    width: 100%;
+  }
+}

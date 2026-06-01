@@ -1,0 +1,163 @@
+.recipe-card {
+  background: #FFFFFF;
+  border-radius: 0;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  border: 1px solid #F0F0F0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 32px -12px rgba(84, 128, 84, 0.15);
+  border-color: #548054;
+}
+
+.recipe-card-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background: #FAFAFA;
+  position: relative;
+}
+
+.recipe-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.recipe-card:hover .recipe-card-image img {
+  transform: scale(1.05);
+}
+
+.recipe-card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.recipe-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #206020;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.3px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.recipe-info {
+  margin-bottom: 20px;
+}
+
+.cook-time {
+  font-size: 13px;
+  color: #548054;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  letter-spacing: 0.3px;
+  text-transform: lowercase;
+  font-weight: 500;
+  background: rgba(84, 128, 84, 0.08);
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.view-recipe-btn {
+  width: 100%;
+  padding: 12px 20px;
+  background: #548054;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: lowercase;
+  letter-spacing: 0.5px;
+  font-family: 'Inter', sans-serif;
+}
+
+.view-recipe-btn:hover {
+  background: #406940;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(84, 128, 84, 0.3);
+}
+
+.view-recipe-btn:active {
+  transform: translateY(0);
+}
+
+/* Optional: Add a subtle gradient overlay on image hover */
+.recipe-card-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, transparent 0%, rgba(84, 128, 84, 0.1) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.recipe-card:hover .recipe-card-image::after {
+  opacity: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .recipe-card {
+    border-radius: 0;
+  }
+  
+  .recipe-card-image {
+    height: 200px;
+  }
+  
+  .recipe-card-content {
+    padding: 16px;
+  }
+  
+  .recipe-title {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .cook-time {
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+  
+  .view-recipe-btn {
+    padding: 10px 16px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+}
+
+/* Animation for card entrance */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.recipe-card {
+  animation: fadeInUp 0.5s ease forwards;
+}

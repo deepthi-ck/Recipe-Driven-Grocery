@@ -1,0 +1,2784 @@
+[{
+  "_id": {
+    "$oid": "69cb7399b0b1b8c976c9ebd0"
+  },
+  "name": "Chicken",
+  "description": "Fresh chicken for all your curry needs",
+  "category": "Meat",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "FreshFarm",
+      "price": 220,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb7399b0b1b8c976c9ebd1"
+      }
+    },
+    {
+      "name": "Suguna",
+      "price": 240,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 80,
+      "_id": {
+        "$oid": "69cb7399b0b1b8c976c9ebd2"
+      }
+    },
+    {
+      "name": "Zorabian",
+      "price": 280,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 50,
+      "_id": {
+        "$oid": "69cb7399b0b1b8c976c9ebd3"
+      }
+    },
+    {
+      "name": "Venky's",
+      "price": 230,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 90,
+      "_id": {
+        "$oid": "69cb7399b0b1b8c976c9ebd4"
+      }
+    }
+  ],
+  "defaultBrand": "FreshFarm",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "chicken",
+    "meat",
+    "protein",
+    "poultry",
+    "boneless",
+    "curry cut",
+    "fresh chicken",
+    "broiler"
+  ],
+  "keywords": [
+    "chicken",
+    "kozhi",
+    "meat",
+    "broiler",
+    "fresh chicken",
+    "chicken pieces",
+    "curry chicken"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941081274925",
+  "createdAt": {
+    "$date": "2026-03-31T07:11:21.379Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:11:21.379Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73a2b0b1b8c976c9ebd6"
+  },
+  "name": "Butter",
+  "description": "Creamy butter for cooking and baking",
+  "category": "Dairy",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Amul",
+      "price": 55,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cb73a2b0b1b8c976c9ebd7"
+      }
+    },
+    {
+      "name": "Aavin",
+      "price": 52,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cb73a2b0b1b8c976c9ebd8"
+      }
+    },
+    {
+      "name": "Nandini",
+      "price": 54,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 160,
+      "_id": {
+        "$oid": "69cb73a2b0b1b8c976c9ebd9"
+      }
+    },
+    {
+      "name": "Milma",
+      "price": 53,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 140,
+      "_id": {
+        "$oid": "69cb73a2b0b1b8c976c9ebda"
+      }
+    }
+  ],
+  "defaultBrand": "Amul",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "butter",
+    "dairy",
+    "unsalted",
+    "salted",
+    "cooking butter",
+    "baking butter",
+    "creamy"
+  ],
+  "keywords": [
+    "butter",
+    "vennai",
+    "makkhan",
+    "dairy",
+    "cream butter",
+    "cooking butter"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD177494109066214",
+  "createdAt": {
+    "$date": "2026-03-31T07:11:30.664Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:11:30.664Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73a9b0b1b8c976c9ebdc"
+  },
+  "name": "Tomatoes",
+  "description": "Fresh juicy tomatoes",
+  "category": "Vegetables",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Local Farm",
+      "price": 40,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 300,
+      "_id": {
+        "$oid": "69cb73a9b0b1b8c976c9ebdd"
+      }
+    },
+    {
+      "name": "Organic India",
+      "price": 65,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cb73a9b0b1b8c976c9ebde"
+      }
+    },
+    {
+      "name": "Kissan Fresh",
+      "price": 45,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cb73a9b0b1b8c976c9ebdf"
+      }
+    },
+    {
+      "name": "Farm Fresh",
+      "price": 38,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 250,
+      "_id": {
+        "$oid": "69cb73a9b0b1b8c976c9ebe0"
+      }
+    }
+  ],
+  "defaultBrand": "Local Farm",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "tomatoes",
+    "vegetables",
+    "fresh",
+    "ripe",
+    "red tomatoes",
+    "salad tomatoes",
+    "cooking tomatoes"
+  ],
+  "keywords": [
+    "tomatoes",
+    "thakkali",
+    "tamatar",
+    "fresh tomatoes",
+    "vegetables",
+    "red tomatoes"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941097392557",
+  "createdAt": {
+    "$date": "2026-03-31T07:11:37.394Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:11:37.394Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73b0b0b1b8c976c9ebe2"
+  },
+  "name": "Fresh Cream",
+  "description": "Rich fresh cream for gravies and desserts",
+  "category": "Dairy",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Amul",
+      "price": 50,
+      "unit": "200ml",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cb73b0b0b1b8c976c9ebe3"
+      }
+    },
+    {
+      "name": "Aavin",
+      "price": 48,
+      "unit": "200ml",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cb73b0b0b1b8c976c9ebe4"
+      }
+    },
+    {
+      "name": "Nandini",
+      "price": 49,
+      "unit": "200ml",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 130,
+      "_id": {
+        "$oid": "69cb73b0b0b1b8c976c9ebe5"
+      }
+    },
+    {
+      "name": "Milma",
+      "price": 47,
+      "unit": "200ml",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 110,
+      "_id": {
+        "$oid": "69cb73b0b0b1b8c976c9ebe6"
+      }
+    }
+  ],
+  "defaultBrand": "Amul",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "cream",
+    "fresh cream",
+    "dairy",
+    "whipping cream",
+    "cooking cream",
+    "heavy cream",
+    "malai"
+  ],
+  "keywords": [
+    "fresh cream",
+    "malai",
+    "cooking cream",
+    "whipping cream",
+    "dairy cream",
+    "heavy cream"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941104425437",
+  "createdAt": {
+    "$date": "2026-03-31T07:11:44.427Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:11:44.427Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73c1b0b1b8c976c9ebe8"
+  },
+  "name": "Cashews",
+  "description": "Premium cashew nuts",
+  "category": "Other",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Nutty",
+      "price": 450,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 80,
+      "_id": {
+        "$oid": "69cb73c1b0b1b8c976c9ebe9"
+      }
+    },
+    {
+      "name": "Kaju King",
+      "price": 420,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb73c1b0b1b8c976c9ebea"
+      }
+    },
+    {
+      "name": "Premium Nuts",
+      "price": 480,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 60,
+      "_id": {
+        "$oid": "69cb73c1b0b1b8c976c9ebeb"
+      }
+    },
+    {
+      "name": "Local Fresh",
+      "price": 400,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cb73c1b0b1b8c976c9ebec"
+      }
+    }
+  ],
+  "defaultBrand": "Nutty",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "cashews",
+    "nuts",
+    "dry fruits",
+    "kaju",
+    "premium nuts",
+    "whole cashews",
+    "cashew nuts"
+  ],
+  "keywords": [
+    "cashews",
+    "kaju",
+    "mundhiri",
+    "nuts",
+    "dry fruits",
+    "cashew nuts",
+    "whole cashews"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941121102893",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:01.103Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:01.103Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73c6b0b1b8c976c9ebee"
+  },
+  "name": "Ginger Garlic Paste",
+  "description": "Fresh ginger garlic paste for cooking",
+  "category": "Spices",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Mother's Recipe",
+      "price": 35,
+      "unit": "pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cb73c6b0b1b8c976c9ebef"
+      }
+    },
+    {
+      "name": "Aachi",
+      "price": 30,
+      "unit": "pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cb73c6b0b1b8c976c9ebf0"
+      }
+    },
+    {
+      "name": "Sakthi",
+      "price": 32,
+      "unit": "pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 130,
+      "_id": {
+        "$oid": "69cb73c6b0b1b8c976c9ebf1"
+      }
+    },
+    {
+      "name": "MTR",
+      "price": 38,
+      "unit": "pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb73c6b0b1b8c976c9ebf2"
+      }
+    }
+  ],
+  "defaultBrand": "Mother's Recipe",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "ginger",
+    "garlic",
+    "paste",
+    "spices",
+    "cooking paste",
+    "ginger garlic paste",
+    "adrak lehsun"
+  ],
+  "keywords": [
+    "ginger garlic paste",
+    "adrak lehsun paste",
+    "cooking paste",
+    "spice paste",
+    "fresh paste"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD177494112669053",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:06.690Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:06.690Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73cdb0b1b8c976c9ebf4"
+  },
+  "name": "Red Chili Powder",
+  "description": "Pure red chili powder",
+  "category": "Spices",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Sakthi",
+      "price": 40,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 180,
+      "_id": {
+        "$oid": "69cb73cdb0b1b8c976c9ebf5"
+      }
+    },
+    {
+      "name": "Aachi",
+      "price": 38,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cb73cdb0b1b8c976c9ebf6"
+      }
+    },
+    {
+      "name": "MTR",
+      "price": 42,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cb73cdb0b1b8c976c9ebf7"
+      }
+    },
+    {
+      "name": "MDH",
+      "price": 45,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 160,
+      "_id": {
+        "$oid": "69cb73cdb0b1b8c976c9ebf8"
+      }
+    }
+  ],
+  "defaultBrand": "Sakthi",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "red chili",
+    "chili powder",
+    "spice",
+    "hot",
+    "lal mirch",
+    "milagai podi",
+    "spicy"
+  ],
+  "keywords": [
+    "red chili powder",
+    "lal mirch",
+    "milagai podi",
+    "chili powder",
+    "spicy powder"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD177494113358428",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:13.585Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:13.585Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73d3b0b1b8c976c9ebfa"
+  },
+  "name": "Whole Spices",
+  "description": "Whole spices mix for biryani and curries",
+  "category": "Spices",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "MDH",
+      "price": 80,
+      "unit": "100g pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb73d3b0b1b8c976c9ebfb"
+      }
+    },
+    {
+      "name": "Eastern",
+      "price": 75,
+      "unit": "100g pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cb73d3b0b1b8c976c9ebfc"
+      }
+    },
+    {
+      "name": "Sakthi",
+      "price": 85,
+      "unit": "100g pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 90,
+      "_id": {
+        "$oid": "69cb73d3b0b1b8c976c9ebfd"
+      }
+    },
+    {
+      "name": "Aachi",
+      "price": 78,
+      "unit": "100g pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 110,
+      "_id": {
+        "$oid": "69cb73d3b0b1b8c976c9ebfe"
+      }
+    }
+  ],
+  "defaultBrand": "MDH",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "whole spices",
+    "cinnamon",
+    "cardamom",
+    "cloves",
+    "bay leaf",
+    "spice mix",
+    "biriyani spices"
+  ],
+  "keywords": [
+    "whole spices",
+    "cinnamon",
+    "cardamom",
+    "cloves",
+    "bay leaf",
+    "star anise",
+    "biriyani masala"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941139241449",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:19.242Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:19.242Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73d9b0b1b8c976c9ec00"
+  },
+  "name": "Kasuri Methi",
+  "description": "Dried fenugreek leaves",
+  "category": "Spices",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Sakthi",
+      "price": 25,
+      "unit": "50g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cb73d9b0b1b8c976c9ec01"
+      }
+    },
+    {
+      "name": "Aachi",
+      "price": 22,
+      "unit": "50g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 140,
+      "_id": {
+        "$oid": "69cb73d9b0b1b8c976c9ec02"
+      }
+    },
+    {
+      "name": "MTR",
+      "price": 28,
+      "unit": "50g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb73d9b0b1b8c976c9ec03"
+      }
+    },
+    {
+      "name": "MDH",
+      "price": 26,
+      "unit": "50g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 110,
+      "_id": {
+        "$oid": "69cb73d9b0b1b8c976c9ec04"
+      }
+    }
+  ],
+  "defaultBrand": "Sakthi",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "kasuri methi",
+    "dried fenugreek",
+    "methi leaves",
+    "spice",
+    "fenugreek",
+    "vendhaya keerai"
+  ],
+  "keywords": [
+    "kasuri methi",
+    "dried fenugreek",
+    "methi",
+    "vendhaya keerai",
+    "fenugreek leaves"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941145454890",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:25.455Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:25.455Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73dfb0b1b8c976c9ec06"
+  },
+  "name": "Honey",
+  "description": "Pure natural honey",
+  "category": "Other",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Dabur",
+      "price": 120,
+      "unit": "500g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb73dfb0b1b8c976c9ec07"
+      }
+    },
+    {
+      "name": "Himalaya",
+      "price": 130,
+      "unit": "500g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 80,
+      "_id": {
+        "$oid": "69cb73dfb0b1b8c976c9ec08"
+      }
+    },
+    {
+      "name": "Patanjali",
+      "price": 110,
+      "unit": "500g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cb73dfb0b1b8c976c9ec09"
+      }
+    },
+    {
+      "name": "Organic India",
+      "price": 180,
+      "unit": "500g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 60,
+      "_id": {
+        "$oid": "69cb73dfb0b1b8c976c9ec0a"
+      }
+    }
+  ],
+  "defaultBrand": "Dabur",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "honey",
+    "sweetener",
+    "natural",
+    "organic",
+    "raw honey",
+    "pure honey",
+    "shahad"
+  ],
+  "keywords": [
+    "honey",
+    "then",
+    "shahad",
+    "natural sweetener",
+    "organic honey",
+    "pure honey"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941151246347",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:31.251Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:31.251Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73e4b0b1b8c976c9ec0c"
+  },
+  "name": "Salt",
+  "description": "Pure iodized salt",
+  "category": "Spices",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Tata",
+      "price": 20,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 500,
+      "_id": {
+        "$oid": "69cb73e4b0b1b8c976c9ec0d"
+      }
+    },
+    {
+      "name": "Captain Cook",
+      "price": 18,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 450,
+      "_id": {
+        "$oid": "69cb73e4b0b1b8c976c9ec0e"
+      }
+    },
+    {
+      "name": "Annalakshmi",
+      "price": 22,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 400,
+      "_id": {
+        "$oid": "69cb73e4b0b1b8c976c9ec0f"
+      }
+    },
+    {
+      "name": "Sakthi",
+      "price": 19,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 420,
+      "_id": {
+        "$oid": "69cb73e4b0b1b8c976c9ec10"
+      }
+    }
+  ],
+  "defaultBrand": "Tata",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "salt",
+    "iodized salt",
+    "table salt",
+    "cooking salt",
+    "sea salt",
+    "uppu"
+  ],
+  "keywords": [
+    "salt",
+    "uppu",
+    "namak",
+    "cooking salt",
+    "iodized salt",
+    "table salt"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941156935116",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:36.937Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:36.937Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73ecb0b1b8c976c9ec12"
+  },
+  "name": "Oil",
+  "description": "Pure cooking oil",
+  "category": "Other",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Fortune",
+      "price": 110,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 250,
+      "_id": {
+        "$oid": "69cb73ecb0b1b8c976c9ec13"
+      }
+    },
+    {
+      "name": "Freedom",
+      "price": 115,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 220,
+      "_id": {
+        "$oid": "69cb73ecb0b1b8c976c9ec14"
+      }
+    },
+    {
+      "name": "Gold Winner",
+      "price": 120,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cb73ecb0b1b8c976c9ec15"
+      }
+    },
+    {
+      "name": "Saffola",
+      "price": 140,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 180,
+      "_id": {
+        "$oid": "69cb73ecb0b1b8c976c9ec16"
+      }
+    }
+  ],
+  "defaultBrand": "Fortune",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "oil",
+    "cooking oil",
+    "vegetable oil",
+    "sunflower oil",
+    "refined oil",
+    "talin"
+  ],
+  "keywords": [
+    "cooking oil",
+    "vegetable oil",
+    "refined oil",
+    "sunflower oil",
+    "talin",
+    "oil"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941164181573",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:44.182Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:44.182Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73f2b0b1b8c976c9ec18"
+  },
+  "name": "Fried Onions",
+  "description": "Crispy fried onions for biryani",
+  "category": "Other",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Mother's Recipe",
+      "price": 40,
+      "unit": "100g pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 80,
+      "_id": {
+        "$oid": "69cb73f2b0b1b8c976c9ec19"
+      }
+    },
+    {
+      "name": "Aachi",
+      "price": 35,
+      "unit": "100g pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb73f2b0b1b8c976c9ec1a"
+      }
+    },
+    {
+      "name": "Sakthi",
+      "price": 38,
+      "unit": "100g pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 90,
+      "_id": {
+        "$oid": "69cb73f2b0b1b8c976c9ec1b"
+      }
+    },
+    {
+      "name": "Biryani Special",
+      "price": 45,
+      "unit": "100g pack",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 70,
+      "_id": {
+        "$oid": "69cb73f2b0b1b8c976c9ec1c"
+      }
+    }
+  ],
+  "defaultBrand": "Mother's Recipe",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "fried onions",
+    "crispy onions",
+    "biryani topping",
+    "onion fry",
+    "caramelized onions",
+    "birista"
+  ],
+  "keywords": [
+    "fried onions",
+    "birista",
+    "crispy onions",
+    "biryani onions",
+    "caramelized onions"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941170274167",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:50.275Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:50.275Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73f7b0b1b8c976c9ec1e"
+  },
+  "name": "Lemon",
+  "description": "Fresh lemons",
+  "category": "Vegetables",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Local Farm",
+      "price": 10,
+      "unit": "piece",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 500,
+      "_id": {
+        "$oid": "69cb73f7b0b1b8c976c9ec1f"
+      }
+    },
+    {
+      "name": "Organic India",
+      "price": 15,
+      "unit": "piece",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 300,
+      "_id": {
+        "$oid": "69cb73f7b0b1b8c976c9ec20"
+      }
+    },
+    {
+      "name": "Fresh Farm",
+      "price": 12,
+      "unit": "piece",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 400,
+      "_id": {
+        "$oid": "69cb73f7b0b1b8c976c9ec21"
+      }
+    }
+  ],
+  "defaultBrand": "Local Farm",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "lemon",
+    "citrus",
+    "fresh lemon",
+    "Fresh Lemon Juice",
+    "elumichai",
+    "nimbu",
+    "lime"
+  ],
+  "keywords": [
+    "lemon",
+    "elumichai",
+    "nimbu",
+    "lemon juice",
+    "citrus fruit",
+    "lime"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941175355362",
+  "createdAt": {
+    "$date": "2026-03-31T07:12:55.356Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:12:55.356Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb73fdb0b1b8c976c9ec23"
+  },
+  "name": "Yogurt",
+  "description": "Fresh creamy yogurt",
+  "category": "Dairy",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Amul",
+      "price": 45,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cb73fdb0b1b8c976c9ec24"
+      }
+    },
+    {
+      "name": "Aavin",
+      "price": 42,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 180,
+      "_id": {
+        "$oid": "69cb73fdb0b1b8c976c9ec25"
+      }
+    },
+    {
+      "name": "Nandini",
+      "price": 44,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 170,
+      "_id": {
+        "$oid": "69cb73fdb0b1b8c976c9ec26"
+      }
+    },
+    {
+      "name": "Milma",
+      "price": 43,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 160,
+      "_id": {
+        "$oid": "69cb73fdb0b1b8c976c9ec27"
+      }
+    }
+  ],
+  "defaultBrand": "Amul",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "yogurt",
+    "curd",
+    "dahi",
+    "thayir",
+    "probiotic",
+    "fresh curd",
+    "dairy"
+  ],
+  "keywords": [
+    "yogurt",
+    "curd",
+    "dahi",
+    "thayir",
+    "fresh curd",
+    "probiotic",
+    "dairy"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941181451555",
+  "createdAt": {
+    "$date": "2026-03-31T07:13:01.453Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:13:01.453Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb7403b0b1b8c976c9ec29"
+  },
+  "name": "Basmati Rice",
+  "description": "Premium long grain basmati rice",
+  "category": "Grains",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "India Gate",
+      "price": 120,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cb7403b0b1b8c976c9ec2a"
+      }
+    },
+    {
+      "name": "Daawat",
+      "price": 110,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 180,
+      "_id": {
+        "$oid": "69cb7403b0b1b8c976c9ec2b"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "price": 160,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cb7403b0b1b8c976c9ec2c"
+      }
+    },
+    {
+      "name": "Lal Qilla",
+      "price": 130,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 170,
+      "_id": {
+        "$oid": "69cb7403b0b1b8c976c9ec2d"
+      }
+    }
+  ],
+  "defaultBrand": "India Gate",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "basmati",
+    "rice",
+    "long grain",
+    "aromatic rice",
+    "premium rice",
+    "pulao rice",
+    "biriyani rice"
+  ],
+  "keywords": [
+    "basmati rice",
+    "long grain rice",
+    "aromatic rice",
+    "pulao rice",
+    "biriyani rice"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941187651256",
+  "createdAt": {
+    "$date": "2026-03-31T07:13:07.652Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:13:07.652Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb7409b0b1b8c976c9ec2f"
+  },
+  "name": "Onions",
+  "description": "Fresh red onions",
+  "category": "Vegetables",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Local Farm",
+      "price": 40,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 350,
+      "_id": {
+        "$oid": "69cb7409b0b1b8c976c9ec30"
+      }
+    },
+    {
+      "name": "Organic India",
+      "price": 60,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cb7409b0b1b8c976c9ec31"
+      }
+    },
+    {
+      "name": "Kissan Fresh",
+      "price": 45,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 250,
+      "_id": {
+        "$oid": "69cb7409b0b1b8c976c9ec32"
+      }
+    },
+    {
+      "name": "Farm Fresh",
+      "price": 38,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 300,
+      "_id": {
+        "$oid": "69cb7409b0b1b8c976c9ec33"
+      }
+    }
+  ],
+  "defaultBrand": "Local Farm",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "onions",
+    "red onions",
+    "vegetables",
+    "fresh onions",
+    "cooking onions",
+    "pyaz",
+    "vengayam"
+  ],
+  "keywords": [
+    "onions",
+    "vengayam",
+    "pyaz",
+    "red onions",
+    "cooking onions",
+    "fresh onions"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941193684900",
+  "createdAt": {
+    "$date": "2026-03-31T07:13:13.685Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:13:13.685Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb740fb0b1b8c976c9ec35"
+  },
+  "name": "Milk",
+  "description": "Fresh cow milk",
+  "category": "Dairy",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Amul",
+      "price": 60,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 300,
+      "_id": {
+        "$oid": "69cb740fb0b1b8c976c9ec36"
+      }
+    },
+    {
+      "name": "Aavin",
+      "price": 58,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 280,
+      "_id": {
+        "$oid": "69cb740fb0b1b8c976c9ec37"
+      }
+    },
+    {
+      "name": "Nandini",
+      "price": 56,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 260,
+      "_id": {
+        "$oid": "69cb740fb0b1b8c976c9ec38"
+      }
+    },
+    {
+      "name": "Milma",
+      "price": 57,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 270,
+      "_id": {
+        "$oid": "69cb740fb0b1b8c976c9ec39"
+      }
+    }
+  ],
+  "defaultBrand": "Amul",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "milk",
+    "dairy",
+    "fresh milk",
+    "full cream",
+    "toned milk",
+    "cow milk",
+    "paal"
+  ],
+  "keywords": [
+    "milk",
+    "paal",
+    "doodh",
+    "fresh milk",
+    "full cream milk",
+    "cow milk"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941199561103",
+  "createdAt": {
+    "$date": "2026-03-31T07:13:19.563Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:13:19.563Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb7415b0b1b8c976c9ec3b"
+  },
+  "name": "Ghee",
+  "description": "Pure clarified butter",
+  "category": "Dairy",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Amul",
+      "price": 450,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb7415b0b1b8c976c9ec3c"
+      }
+    },
+    {
+      "name": "Aavin",
+      "price": 440,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 90,
+      "_id": {
+        "$oid": "69cb7415b0b1b8c976c9ec3d"
+      }
+    },
+    {
+      "name": "Nandini",
+      "price": 430,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 85,
+      "_id": {
+        "$oid": "69cb7415b0b1b8c976c9ec3e"
+      }
+    },
+    {
+      "name": "Milma",
+      "price": 445,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 95,
+      "_id": {
+        "$oid": "69cb7415b0b1b8c976c9ec3f"
+      }
+    }
+  ],
+  "defaultBrand": "Amul",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "ghee",
+    "clarified butter",
+    "pure ghee",
+    "desi ghee",
+    "cooking fat",
+    "nei"
+  ],
+  "keywords": [
+    "ghee",
+    "nei",
+    "clarified butter",
+    "desi ghee",
+    "pure ghee",
+    "cooking ghee"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941205603624",
+  "createdAt": {
+    "$date": "2026-03-31T07:13:25.604Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:13:25.604Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb741db0b1b8c976c9ec41"
+  },
+  "name": "Paneer",
+  "description": "Fresh cottage cheese",
+  "category": "Dairy",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Amul",
+      "price": 320,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 80,
+      "_id": {
+        "$oid": "69cb741db0b1b8c976c9ec42"
+      }
+    },
+    {
+      "name": "Aavin",
+      "price": 280,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cb741db0b1b8c976c9ec43"
+      }
+    },
+    {
+      "name": "Nandini",
+      "price": 290,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 90,
+      "_id": {
+        "$oid": "69cb741db0b1b8c976c9ec44"
+      }
+    },
+    {
+      "name": "Milma",
+      "price": 300,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 85,
+      "_id": {
+        "$oid": "69cb741db0b1b8c976c9ec45"
+      }
+    }
+  ],
+  "defaultBrand": "Aavin",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "paneer",
+    "cottage cheese",
+    "fresh cheese",
+    "indian cheese",
+    "protein",
+    "soft cheese"
+  ],
+  "keywords": [
+    "paneer",
+    "cottage cheese",
+    "fresh cheese",
+    "indian cheese",
+    "protein",
+    "soft cheese"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941213644638",
+  "createdAt": {
+    "$date": "2026-03-31T07:13:33.644Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:13:33.644Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cb744eb0b1b8c976c9ecf5"
+  },
+  "name": "Garam Masala",
+  "description": "Aromatic garam masala powder for rich, flavorful curries",
+  "category": "Spices",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Sakthi Masala",
+      "price": 50,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cb744eb0b1b8c976c9ecf6"
+      }
+    },
+    {
+      "name": "Aachi",
+      "price": 45,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 180,
+      "_id": {
+        "$oid": "69cb744eb0b1b8c976c9ecf7"
+      }
+    },
+    {
+      "name": "MTR",
+      "price": 55,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cb744eb0b1b8c976c9ecf8"
+      }
+    },
+    {
+      "name": "Everest",
+      "price": 48,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 160,
+      "_id": {
+        "$oid": "69cb744eb0b1b8c976c9ecf9"
+      }
+    },
+    {
+      "name": "MDH",
+      "price": 52,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 140,
+      "_id": {
+        "$oid": "69cb744eb0b1b8c976c9ecfa"
+      }
+    },
+    {
+      "name": "Eastern",
+      "price": 47,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 130,
+      "_id": {
+        "$oid": "69cb744eb0b1b8c976c9ecfb"
+      }
+    },
+    {
+      "name": "Ramdev",
+      "price": 44,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 110,
+      "_id": {
+        "$oid": "69cb744eb0b1b8c976c9ecfc"
+      }
+    }
+  ],
+  "defaultBrand": "Sakthi Masala",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "garam masala",
+    "spice mix",
+    "masala powder",
+    "curry spice",
+    "aromatic spice",
+    "north indian spice",
+    "cinnamon",
+    "cardamom",
+    "cloves",
+    "cooking spice"
+  ],
+  "keywords": [
+    "garam masala",
+    "garam masala powder",
+    "spice blend",
+    "curry masala",
+    "karam masala",
+    "hot spice mix",
+    "kitchen king masala"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774941262988772",
+  "createdAt": {
+    "$date": "2026-03-31T07:14:22.989Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T07:14:22.989Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcae477051c0438c97b3d"
+  },
+  "name": "Sugar",
+  "description": "Pure white sugar for cooking and beverages",
+  "category": "Other",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Dhampure",
+      "price": 45,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 500,
+      "_id": {
+        "$oid": "69cbcae477051c0438c97b3e"
+      }
+    },
+    {
+      "name": "Mawana",
+      "price": 44,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 480,
+      "_id": {
+        "$oid": "69cbcae477051c0438c97b3f"
+      }
+    },
+    {
+      "name": "EID Parry",
+      "price": 46,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 450,
+      "_id": {
+        "$oid": "69cbcae477051c0438c97b40"
+      }
+    },
+    {
+      "name": "Shree Renuka",
+      "price": 43,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 520,
+      "_id": {
+        "$oid": "69cbcae477051c0438c97b41"
+      }
+    },
+    {
+      "name": "Bajaj",
+      "price": 45,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 400,
+      "_id": {
+        "$oid": "69cbcae477051c0438c97b42"
+      }
+    },
+    {
+      "name": "Sakthi",
+      "price": 44,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 380,
+      "_id": {
+        "$oid": "69cbcae477051c0438c97b43"
+      }
+    }
+  ],
+  "defaultBrand": "Dhampure",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "sugar",
+    "white sugar",
+    "granulated sugar",
+    "sweetener",
+    "cooking sugar",
+    "baking sugar",
+    "chinni",
+    "sakkarai"
+  ],
+  "keywords": [
+    "sugar",
+    "white sugar",
+    "chinni",
+    "sakkarai",
+    "granulated sugar",
+    "refined sugar",
+    "table sugar"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774963428357814",
+  "createdAt": {
+    "$date": "2026-03-31T13:23:48.382Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:23:48.382Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcaf077051c0438c97b45"
+  },
+  "name": "Sugar",
+  "description": "Natural organic sugar",
+  "category": "Other",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Organic India",
+      "price": 85,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cbcaf077051c0438c97b46"
+      }
+    },
+    {
+      "name": "Brown Sugar",
+      "price": 70,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cbcaf077051c0438c97b47"
+      }
+    },
+    {
+      "name": "Organic Tattva",
+      "price": 90,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cbcaf077051c0438c97b48"
+      }
+    },
+    {
+      "name": "Sresta",
+      "price": 80,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 130,
+      "_id": {
+        "$oid": "69cbcaf077051c0438c97b49"
+      }
+    }
+  ],
+  "defaultBrand": "Organic India",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "sugar",
+    "organic sugar",
+    "brown sugar",
+    "natural sweetener",
+    "unrefined sugar"
+  ],
+  "keywords": [
+    "organic sugar",
+    "brown sugar",
+    "natural sugar",
+    "unrefined sugar",
+    "healthy sugar"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774963440484171",
+  "createdAt": {
+    "$date": "2026-03-31T13:24:00.487Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:24:00.487Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcaf977051c0438c97b4b"
+  },
+  "name": "Sugar",
+  "description": "Pure white sugar - small pack",
+  "category": "Other",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Dhampure",
+      "price": 15,
+      "unit": "500g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 800,
+      "_id": {
+        "$oid": "69cbcaf977051c0438c97b4c"
+      }
+    },
+    {
+      "name": "Mawana",
+      "price": 14,
+      "unit": "500g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 750,
+      "_id": {
+        "$oid": "69cbcaf977051c0438c97b4d"
+      }
+    },
+    {
+      "name": "EID Parry",
+      "price": 16,
+      "unit": "500g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 700,
+      "_id": {
+        "$oid": "69cbcaf977051c0438c97b4e"
+      }
+    }
+  ],
+  "defaultBrand": "Dhampure",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "sugar",
+    "white sugar",
+    "small pack",
+    "sweetener",
+    "cooking sugar"
+  ],
+  "keywords": [
+    "sugar",
+    "small pack sugar",
+    "chinni",
+    "sakkarai"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD177496344923861",
+  "createdAt": {
+    "$date": "2026-03-31T13:24:09.239Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:24:09.239Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcba977051c0438c97dda"
+  },
+  "name": "Biryani Masala",
+  "description": "",
+  "category": "Spices",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Aachi",
+      "price": 35,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 120,
+      "_id": {
+        "$oid": "69cbcba977051c0438c97ddb"
+      }
+    },
+    {
+      "name": "Sakthi",
+      "price": 40,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cbcba977051c0438c97ddc"
+      }
+    },
+    {
+      "name": "MTR",
+      "price": 45,
+      "unit": "100g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 80,
+      "_id": {
+        "$oid": "69cbcba977051c0438c97ddd"
+      }
+    }
+  ],
+  "defaultBrand": "Aachi",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "biryani",
+    "masala",
+    "spice mix",
+    "biriyani masala"
+  ],
+  "keywords": [
+    "biryani masala",
+    "biriyani masala",
+    "spice mix"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD177496362527516",
+  "createdAt": {
+    "$date": "2026-03-31T13:27:05.278Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:27:05.278Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcbb477051c0438c97ddf"
+  },
+  "name": "Mint Leaves",
+  "description": "",
+  "category": "Vegetables",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Local Farm",
+      "price": 15,
+      "unit": "bunch",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cbcbb477051c0438c97de0"
+      }
+    },
+    {
+      "name": "Organic Fresh",
+      "price": 25,
+      "unit": "bunch",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cbcbb477051c0438c97de1"
+      }
+    }
+  ],
+  "defaultBrand": "Local Farm",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "mint",
+    "pudina",
+    "herbs",
+    "fresh mint"
+  ],
+  "keywords": [
+    "mint leaves",
+    "pudina",
+    "pothina"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774963636114955",
+  "createdAt": {
+    "$date": "2026-03-31T13:27:16.116Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:27:16.116Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcbbf77051c0438c97de3"
+  },
+  "name": "Coriander Leaves",
+  "description": "",
+  "category": "Vegetables",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Local Farm",
+      "price": 15,
+      "unit": "bunch",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 200,
+      "_id": {
+        "$oid": "69cbcbbf77051c0438c97de4"
+      }
+    },
+    {
+      "name": "Organic Fresh",
+      "price": 25,
+      "unit": "bunch",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 100,
+      "_id": {
+        "$oid": "69cbcbbf77051c0438c97de5"
+      }
+    }
+  ],
+  "defaultBrand": "Local Farm",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "coriander",
+    "cilantro",
+    "dhania",
+    "herbs"
+  ],
+  "keywords": [
+    "coriander leaves",
+    "kothamalli",
+    "dhania"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD177496364754061",
+  "createdAt": {
+    "$date": "2026-03-31T13:27:27.541Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:27:27.541Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcbc977051c0438c97de7"
+  },
+  "name": "Green Chilies",
+  "description": "",
+  "category": "Vegetables",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Local Farm",
+      "price": 30,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 150,
+      "_id": {
+        "$oid": "69cbcbc977051c0438c97de8"
+      }
+    },
+    {
+      "name": "Organic Fresh",
+      "price": 45,
+      "unit": "kg",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 80,
+      "_id": {
+        "$oid": "69cbcbc977051c0438c97de9"
+      }
+    }
+  ],
+  "defaultBrand": "Local Farm",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "green chilies",
+    "spicy",
+    "chili",
+    "hari mirch"
+  ],
+  "keywords": [
+    "green chilies",
+    "pachai milagai",
+    "hari mirch"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774963657445354",
+  "createdAt": {
+    "$date": "2026-03-31T13:27:37.446Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:27:37.446Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcbd377051c0438c97deb"
+  },
+  "name": "Saffron",
+  "description": "",
+  "category": "Spices",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "MDH",
+      "price": 350,
+      "unit": "1g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 50,
+      "_id": {
+        "$oid": "69cbcbd377051c0438c97dec"
+      }
+    },
+    {
+      "name": "Everest",
+      "price": 320,
+      "unit": "1g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 40,
+      "_id": {
+        "$oid": "69cbcbd377051c0438c97ded"
+      }
+    },
+    {
+      "name": "Sakthi",
+      "price": 380,
+      "unit": "1g",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 30,
+      "_id": {
+        "$oid": "69cbcbd377051c0438c97dee"
+      }
+    }
+  ],
+  "defaultBrand": "MDH",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "saffron",
+    "kesar",
+    "spice",
+    "premium"
+  ],
+  "keywords": [
+    "saffron",
+    "kesar",
+    "zafran"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774963667123952",
+  "createdAt": {
+    "$date": "2026-03-31T13:27:47.124Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:27:47.124Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cbcbdd77051c0438c97df0"
+  },
+  "name": "Milk",
+  "description": "",
+  "category": "Dairy",
+  "subCategory": "",
+  "price": 0,
+  "originalPrice": 0,
+  "unit": "",
+  "unitValue": 1,
+  "quantity": 0,
+  "image": "",
+  "store": "Fresh Mart",
+  "brand": "Generic",
+  "brands": [
+    {
+      "name": "Amul",
+      "price": 60,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 300,
+      "_id": {
+        "$oid": "69cbcbdd77051c0438c97df1"
+      }
+    },
+    {
+      "name": "Aavin",
+      "price": 58,
+      "unit": "liter",
+      "originalPrice": 0,
+      "discount": 0,
+      "isAvailable": true,
+      "quantity": 280,
+      "_id": {
+        "$oid": "69cbcbdd77051c0438c97df2"
+      }
+    }
+  ],
+  "defaultBrand": "Amul",
+  "isAvailable": true,
+  "discount": 0,
+  "tags": [
+    "milk",
+    "dairy",
+    "fresh milk",
+    "warm milk"
+  ],
+  "keywords": [
+    "milk",
+    "paal",
+    "fresh milk",
+    "warm milk"
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "productId": "PROD1774963677183587",
+  "createdAt": {
+    "$date": "2026-03-31T13:27:57.186Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T13:27:57.186Z"
+  },
+  "__v": 0
+}]

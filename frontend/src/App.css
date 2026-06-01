@@ -1,0 +1,145 @@
+.App {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Main Content Wrapper - White background with sharp corners */
+.app-content {
+  background: #FFFFFF;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  border: none;
+  border-radius: 0;
+}
+
+/* Typography */
+h1, h2, h3, .logo-text {
+  font-family: 'Playfair Display', serif;
+  color: #206020;
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #206020;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #206020;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #cfddcf;
+}
+
+/* Buttons - using the palette colors */
+.btn-primary {
+  background: #608040;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 48px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  text-transform: lowercase;
+  letter-spacing: 0.3px;
+}
+
+.btn-primary:hover {
+  background: #408040;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(96, 128, 64, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #608040;
+  border: 1.5px solid #608040;
+  padding: 14px 32px;
+  border-radius: 48px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: lowercase;
+}
+
+.btn-secondary:hover {
+  background: #608040;
+  color: white;
+  border-color: #608040;
+  transform: translateY(-2px);
+}
+
+/* Input Styles */
+input, textarea, select {
+  border: 1.5px solid #E8E8E8;
+  border-radius: 8px;
+  padding: 14px 18px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  outline: none;
+  font-family: 'Inter', sans-serif;
+  background: white;
+  color: #206020;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #608040;
+  box-shadow: 0 0 0 4px rgba(96, 128, 64, 0.1);
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Links */
+a {
+  color: #608040;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #408040;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .App {
+    padding: 20px 16px;
+  }
+  
+  h1 {
+    font-size: 36px;
+  }
+  
+  h2 {
+    font-size: 28px;
+  }
+  
+  .app-content {
+    border-radius: 0;
+  }
+}
